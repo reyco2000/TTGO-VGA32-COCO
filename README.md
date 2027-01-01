@@ -4,6 +4,8 @@
 
 A full **TRS-80 Color Computer** (CoCo 2 and CoCo 3) emulator running on the ESP32  **[LilyGo TTGO VGA32 v1.4](https://lilygo.cc/en-us/products/fabgl-vga32?_pos=1&_sid=4c095f59b&_ss=r)** board (ESP32-WROVER). Inspired on  [XRoar](http://www.6809.org.uk/xroar/) emulator.
 
+> **Looking for a CoCo 3-only emulator?** See [TTGO-VGA32-CoCo3](https://github.com/reyco2000/TTGO-VGA32-CoCo3): a separate CoCo 3 emulator for the same board, ported from MAME.
+
 **v0.24.0 — November 26, 2026** (LilyGo TTGO VGA32 port)
 
 ## Features
